@@ -1,1 +1,15 @@
-spring.application.name=rest-spring-boot-java-deploy-aws
+spring:
+  application:
+    name: rest-spring-boot-java-deploy-aws
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/java_aws?useTimezone=true&serverTimezone=UTC
+    username: root
+    password: admin123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+    show-sql: false
